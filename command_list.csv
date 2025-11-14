@@ -1,0 +1,80 @@
+    1  сcd Desktop
+    2  cd Desktop
+    3  mkdir HW10
+    4  YTVF
+    5  [200~# Створи папку для роботи
+    6  mkdir QA_Homework
+    7  cd QA_Homework
+    8  [200~
+    9  help ls
+   10  q
+   11  ls
+   12  cler
+   13  clear
+   14  mkdir Git
+   15  ls
+   16  mkdir Git11
+   17  ls
+   18  clear
+   19  git clone https://github.com/olesjalelekach-pixel/HW10
+   20  cd HW10
+   21  touch text_ignore.txt
+   22  echo "text_ignore.txt" >> .gitignore
+   23  git status
+   24  git add .
+   25  git commit -m "Add .gitignore rule and update files"
+   26  [200~git config --global user.name "Olesja"
+   27  git config --global user.email "olesjalekach.pixel@gmail.com"
+   28  commit
+   29  git commit
+   30  touch main_test.txt
+   31  git add .
+   32  git commit -m "Add empty main_test.txt file"
+   33  [200~git checkout -b develop~
+   34  git checkout -b develop
+   35  touch develop_test.txt
+   36  git add .
+   37  git commit -m "Add develop_test.txt file"
+   38  echo "just a small change" >> develop_test.txt
+   39  git status
+   40  git commit -m "Add develop_test.txt file"
+   41  git status
+   42  git add .
+   43  git commit -m "Update develop_test.txt with a small change"
+   44  git checkout main
+   45  git merge develop
+   46  git log --oneline --graph --decorate
+   47  history > command_list.csv
+   48  git add .
+   49  git commit -m "Add command_list.csv and final changes"
+   50  git push
+   51  git push --set-upstream origin main
+   52  [200~git clone https://github.com/olesjalelekach-pixel/HW_10.git
+   53  git add command_list.csv
+   54  git commit -m "Add missing git clone command"
+   55  git push
+   56  git clone https://github.com/olesjalelekach-pixel/HW10.git
+   57  clear
+   58  git clone https://github.com/olesjalelekach-pixel/HW_10.git
+   59  cd HW_10
+   60  touch text_ignore.txt
+   61  echo "text_ignore.txt" >> .gitignore
+   62  git status
+   63  git add .
+   64  git commit -m "Add text_ignore.txt and update .gitignore"
+   65  touch main_test.txt
+   66  git add .
+   67  git commit -m "Add empty main_test.txt file"
+   68  git checkout -b develop
+   69  touch develop_test.txt
+   70  git add .
+   71  git commit -m "Add develop_test.txt file"
+   72  echo "just a small change" >> develop_test.txt
+   73  git status
+   74  git add .
+   75  git commit -m "Update develop_test.txt with a small change"
+   76  git checkout main
+   77  git merge develop
+   78  git log --oneline --graph --decorate
+   79  [200~history > command_list.csv
+   80  history > command_list.csv
